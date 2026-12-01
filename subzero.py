@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""SnowDesk / Kar Yılbaşı Ana Overlay Uygulaması"""
+"""Subzero / Kar Yılbaşı Ana Overlay Uygulaması"""
 import sys, os, math, random, time, ctypes, gc
 from ctypes import wintypes
 from PyQt5.QtCore import Qt, QTimer, QPointF, QRectF
